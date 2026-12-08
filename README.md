@@ -57,12 +57,12 @@
 <div align="center">
 
 <a href="https://github.com/abuhurairahawaan/Cricket-IQ">
-  CRICKET IQ
+  PROJECT'S REPO LINK
 </a>
 
 </div>
 
- 🏏 predicts a batsman's runs, average and strike rate for the next 1 to 5 years, and finds the most similar past player at the same career stage. Built with FastAPI, CatBoost, scikit-learn, BeautifulSoup and React.
+**CricketIQ** 🏏 predicts a batsman's runs, average and strike rate for the next 1 to 5 years, and finds the most similar past player at the same career stage. Built with FastAPI, CatBoost, scikit-learn, BeautifulSoup and React.
 
 
 ## 🌐 Connect With Me
