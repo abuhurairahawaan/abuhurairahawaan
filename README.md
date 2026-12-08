@@ -57,7 +57,7 @@
 <div align="center">
 
 <a href="https://github.com/abuhurairahawaan/Cricket-IQ">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abuhurairahawaan&repo=Cricket-IQ&theme=radical" alt="CricketIQ" />
+ 
 </a>
 
 </div>
@@ -66,16 +66,7 @@
 
 ---
 
-## 📈 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abuhurairahawaan&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abuhurairahawaan&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 
