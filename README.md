@@ -23,11 +23,11 @@
 ## 👨‍💻 About Me
 
 - 🎓 Data Science student at **FAST NUCES**
-- 📊 I like cleaning data, exploring it with charts, and training models that answer real questions
-- 🏏 Built **CricketIQ**, a machine learning app that predicts a batsman's next few years and finds the most similar player in cricket history
-- 🕷️ Learning web scraping with BeautifulSoup to collect my own datasets
-- 🧱 Also working on data structures, C++ and assembly language labs
-- 🌱 Currently learning: classification models, model evaluation, and deploying ML apps
+- 📊 I turn raw, messy data into clear insights, from cleaning and exploring it to building models that answer real questions
+- 🤖 Interested in machine learning, data analysis, and data visualization
+- 🕷️ I like collecting my own datasets with web scraping and APIs
+- 🏏 Built **CricketIQ**, a machine learning app that predicts a batsman's future performance and finds the most similar player in cricket history
+- 🧠 I care about honest results: clean data, fair evaluation, and models I can explain
 - ⚡ Fun fact: I trust a model more after I've tried to break it
 
 ---
